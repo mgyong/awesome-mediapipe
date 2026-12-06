@@ -115,6 +115,8 @@ Please take a quick gander at the [contribution guidelines](https://github.com/m
 
 * [Recognizes hand signs and finger gestures using Python mediapipe](https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe)
 
+* [pose-angles](https://github.com/AxelSportsAI/pose-angles) Joint angles (knee, elbow, hip, shoulder) frame by frame on any sports video from Pose Landmarker results, with annotated video, CSV and GIF output
+
 ## Flutter related
 
 * [Flutter package for MediaPipe Hand tracking example to generate both iOS and Android apps](https://github.com/zhouzaihang/flutter_hand_tracking_plugin)
