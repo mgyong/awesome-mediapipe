@@ -148,6 +148,8 @@ Please take a quick gander at the [contribution guidelines](https://github.com/m
 ## Websites
 
 * [3D Web Hands with MediaPipe + tf.js](https://glitch.com/edit/#!/3dweb-hands?path=README.md%3A1%3A0)
+* [FaceScan Lab 478-Landmark Formulas](https://github.com/ShuanggeAI/facescanlab-478-landmark-formulas) - MIT-licensed geometric formulas for MediaPipe 478-point 3D Face Mesh (head-roll pose normalization, canthal tilt, golden ratio, facial symmetry) with a 100% client-side browser WASM demo at [facescanlab.com](https://facescanlab.com/).
+
 * [Handsfree.js.org](https://handsfree.js.org) - A wrapper library around MediaPipe with a plugin system for quickly creating and sharing handsfree user experiences. Features detailed guides and documentation, integrations and boilerplates, chrome extensions, and more
 
 ### Tutorials
