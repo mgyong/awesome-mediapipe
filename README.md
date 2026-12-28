@@ -45,6 +45,8 @@ Please take a quick gander at the [contribution guidelines](https://github.com/m
 
 * [MediaPipe Python examples using WebRTC based OSSDC VisionAI platform](https://github.com/OSSDC/OSSDC-VisionAI-Core/blob/master/video_processing_mediapipe.py)
 
+* [Athena](https://github.com/Lakshay-bleh/Athena) - Grab a window on a GNOME laptop with your hand and drop it on an Android phone, using hand tracking on both devices (early version).
+
 ## Android examples
 
 *Android examples.*
