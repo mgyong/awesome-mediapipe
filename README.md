@@ -106,6 +106,8 @@ Please take a quick gander at the [contribution guidelines](https://github.com/m
 
 ## Python related
 
+* [hand-mouse](https://github.com/Amirzamani1l/hand-mouse) - Control the desktop mouse (move, click, scroll) with hand gestures via webcam, using MediaPipe hand landmarks and PyAutoGUI.
+
 * [simple-mediapipe](https://github.com/mengfu188/simple-mediapipe) python reimplement
 
 * [MediaPipe Holistic running in Google Colab on WebRTC video stream from Android phone](https://www.youtube.com/watch?v=0l9Bb5IC86E)
